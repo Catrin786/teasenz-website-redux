@@ -1,0 +1,205 @@
+    body {
+      font-family: 'Muli', sans-serif;
+      color: #6d6d6d;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+
+    .container {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      padding: 5px 0;
+      width: 100%;
+    }
+
+    .header-all {
+      color: black;
+      margin: 0;
+    }
+
+    .logo-link {
+      display: block;
+      margin: 0 auto;
+    }
+
+    .logo {
+      max-width: 20%;
+      height: auto;  
+      padding: 20px 0;
+    }
+
+     /* Simplified Navigation */
+    .nav-list {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+      gap: 16px;
+      border-bottom: 1px solid #eee; /* Оставляем только нижнюю черту */
+      width: 100%;
+    }
+
+    .nav-list li {
+      padding: 5px 0;
+    }
+
+    .nav-list a {
+      text-decoration: none;
+      color: #505745;
+      font-weight: 500;
+      font-size: 15px;
+      padding: 5px 0;
+      transition: color 0.3s;
+    }
+
+    .nav-list a:hover {
+      text-decoration: underline;
+      color: #333;
+    }
+
+    /* Content */
+    .product-content {
+      max-width: 1280px;
+      margin: 2em auto;
+      padding: 1em;
+    }
+
+    /* Titles */
+    .product-title {
+      color: #010101;
+      font-family: "Goudy Old Style", serif;
+      font-weight: 400;
+      font-size: 36px;
+      text-align: left;
+      margin-bottom: 20px;
+    }
+
+    .block-title {
+      color: #010101;
+      font-family: "Goudy Old Style", serif;
+      font-weight: 400;
+      font-size: 24px;
+      text-align: left;
+      margin-bottom: 20px;
+    }
+
+    /* Footer */
+    .full-width-footer {
+      background: #f5f5f5;
+      width: 100%;
+      padding-top: 20px;
+      margin-top: 40px;
+    }
+
+    .copyright-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+      text-align: center;
+      border-top: 1px solid #ddd;
+      margin-top: 30px;
+    }
+
+    /* Newsletter */
+    .newsletter {
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    .newsletter .newsletter-title {
+      text-transform: uppercase;
+      color: #454545;
+      font-weight: 800;
+      line-height: 1.1;
+      margin-top: 0;
+      margin-bottom: 2.1rem;
+      text-align: center;
+      letter-spacing: 0.5px;
+    }
+
+    .newsletter-form {
+      max-width: 500px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .input-container {
+      position: relative;
+      border-bottom: 1px solid #6d6d6d;
+      display: flex;
+      align-items: center;
+    }
+
+    .envelope-icon {
+      position: absolute;
+      left: 0;
+      width: 20px;
+      height: 16px;
+      color: #6d6d6d;
+    }
+
+    #email-input {
+      width: 100%;
+      border: none;
+      background: transparent;
+      padding: 5px 0 5px 30px;
+      font-size: 15px;
+      color: #6d6d6d;
+      outline: none;
+    }
+
+    #email-input::placeholder {
+      color: #6d6d6d;
+      opacity: 0.8;
+    }
+
+    .subscribe-btn {
+      background: transparent;
+      border: none;
+      color: #6d6d6d;
+      font-size: 15px;
+      font-weight: 600;
+      text-transform: uppercase;
+      cursor: pointer;
+      padding: 5px 0 5px 10px;
+      transition: color 0.3s;
+      white-space: nowrap;
+    }
+
+    /* Mobile responsiveness */
+ @media (max-width: 768px) {
+      .logo {
+        max-width: 40%;
+      }
+      
+      .nav-list {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 0;
+      }
+      
+      .product-content {
+        margin: 1em;
+        padding: 0.5em;
+      }
+      
+      .product-title {
+        font-size: 28px;
+      }
+      
+      .block-title {
+        font-size: 20px;
+      }
+    }
